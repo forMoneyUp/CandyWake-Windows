@@ -1,0 +1,4 @@
+* text=auto
+*.cmd text eol=crlf
+third_party/json.hpp -text
+third_party/LICENSE.MIT -text

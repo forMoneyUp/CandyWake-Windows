@@ -1,0 +1,12 @@
+out/
+cache/
+.vs/
+CMakeUserPresets.json
+*.devices.json
+*.devices.json.tmp*
+*.pdb
+*.ipch
+*.devices.json.lock
+*.devices.json.columns*
+*.devices.json.smoke-*
+*.devices.json.*
